@@ -1,18 +1,32 @@
-![coldhudbarwiki](https://github.com/user-attachments/assets/5a5afe40-b175-4c51-875c-6d48df8dfdaf)
+![GitHub Release](https://img.shields.io/github/v/release/Cold-Development/ColdBroadcast?style=for-the-badge&logo=github&color=r0b07)
 
-# What is ColdHudBar?
+## 👾 What is ColdBroadcast?
+**ColdBroadcast** is a Minecraft plugin that allows you to broadcast a custom message above player's action bar..<br>
+* This is a plugin based on `ColdDev` library.
+* Multiple locales supported:
+  * `en_EN`
+  * `fr_FR`
+  * `pt_PT`
+  * `ro_RO`
+  * `zh_CN`
+  * `customize your own
 
-![Static Badge](https://img.shields.io/badge/Version-v1.1-orange?logo=verizon&logoColor=ffffff&color=799aca)
+![](https://imgur.com/pwnH3FJ.png)
+![](https://imgur.com/WYEZRK8.png)
+![](https://imgur.com/IuW4oA5.png)
 
-**ColdHudBar** is a Minecraft plugin that allows you to broadcast a custom message above player's action bar.
+---
+## 🛡️ SUPPORT
+If you need any help with ColdBroadcast plugin, including any questions bugs or just chatting, join our [Discord server](https://discord.colddev.dev). Support is granted through Discord faster than anywhere else.
 
-# Support
+---
+## 📈 Download & Installation
+1. Visit [GitHub release](https://github.com/Cold-Development/ColdBroadcast/releases) page.
+2. Download the plugin.
+3. Put the `.jar` file in your `~/plugins` folder.
+4. Start up the server.<br>
+After finishing these steps, you should be able to see `~/plugins/ColdBroadcast` directory, which contains all files that may interest you.<br>
 
-If you need any help with our plugins, including any questions to ask, any bugs to report, or you just want to chat, [join our Discord server](https://discord.colddev.dev/)! We offer support through our server, so feel welcome to join if you need any assistance.
-
-# Download & Installation
-### How to Install
-To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/coldhudbar.117688/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a ColdHudBar folder in the /plugins/ColdHudBar directory, which contains all of the configuration files and data files for ColdHudBar.
-
-# Dependencies
-**ColdHudBar** does not currently require any dependencies. All features will work right out of the box!
+---
+## 🤝 Dependencies
+None! This plugin support PlaceholderAPI. (`softdepend`)
